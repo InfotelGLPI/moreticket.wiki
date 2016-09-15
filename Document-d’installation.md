@@ -1,4 +1,4 @@
-1. Installation du plugin 
+## 1. Installation du plugin 
 
 Le plugin est contenu dans un dossier intitulé « moreticket». L’installation sur GLPI se fait en copiant ce dossier dans le répertoire « plugins » de GLPI.
 
@@ -9,7 +9,8 @@ Ensuite appuyer sur le bouton « Installer » près du nom du plugin, puis « ac
 
 Le plugin est alors en état de fonctionner sur GLPI et est disponible dans le menu « Plugins ».
 
-2. Gestion des droits
+
+## 2. Gestion des droits
 
 Il est possible de refuser l'accès au plugin ou de l'autoriser en précisant l'option lecture ou mise à jour.
 
@@ -17,7 +18,8 @@ Il suffit pour cela, d'aller dans le menu "Administration" > "Profils", de séle
 * _Lecture_ : Aperçu des historiques des mises en attente sur un ticket.
 * _Mise à jour_ : Ajout de la mise en attente et clôture sur le ticket. 
 
-3. Désinstallation du plugin 
+
+## 3. Désinstallation du plugin 
 
 Dans l’interface des plugins « Configuration > Plugins », appuyer sur le bouton « Désinstaller »
 
