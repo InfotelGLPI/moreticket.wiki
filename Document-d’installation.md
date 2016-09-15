@@ -21,8 +21,13 @@ Il suffit pour cela, d'aller dans le menu "Administration" > "Profils", de séle
 
 ![](https://github.com/InfotelGLPI/moreticket/blob/master/screenshots/profil.PNG)
 
+## 3. Configuration du plugin
 
-## 3. Désinstallation du plugin 
+Configuration de la mise en attente et de la solution avec le paramétrage des différents champs obligatoires.
+
+![](https://github.com/InfotelGLPI/moreticket/blob/master/screenshots/config.PNG)
+
+## 4. Désinstallation du plugin 
 
 Dans l’interface des plugins « Configuration > Plugins », appuyer sur le bouton « Désinstaller »
 
