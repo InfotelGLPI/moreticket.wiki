@@ -17,7 +17,7 @@ Ce plugin permet d'ajouter 5 options sur un ticket GLPI :
 
 * A la création et à la modification d'un ticket, lors de la sélection de l'urgence il sera possible d'indiquer une justification selon la configuration du plugin. 
 
-![](https://github.com/InfotelGLPI/moreticket/blob/master/screenshots/miseenattente.PNG)
+![](https://github.com/InfotelGLPI/moreticket/blob/master/screenshots/urgence.PNG)
 
 * Enfin une nouvelle zone sera disponible pour ajouter des informations suite à la clôture du ticket.
 
