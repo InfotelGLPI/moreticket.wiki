@@ -5,13 +5,17 @@ Ainsi que l'affichage d'un mini-formulaire de résolution lors de la résolution
 
 # Fonctionnalités
 
-Ce plugin permet d'ajouter 4 options sur un ticket GLPI :
+Ce plugin permet d'ajouter 5 options sur un ticket GLPI :
 
 * A la création d'un ticket, lors de la sélection du statut "Résolu" ou "Clos", le ticket vous proposera de remplir la solution du ticket.
 
 ![](https://github.com/InfotelGLPI/moreticket/blob/master/screenshots/resolu.PNG)
 
 * A la création et à la modification d'un ticket, lors de la sélection du statut "En attente", vous pourrez définir des types d'attente, la raison de la mise en attente ainsi qu'une date de report. 
+
+![](https://github.com/InfotelGLPI/moreticket/blob/master/screenshots/miseenattente.PNG)
+
+* A la création et à la modification d'un ticket, lors de la sélection de l'urgence il sera possible d'indiquer une justification selon la configuration du plugin. 
 
 ![](https://github.com/InfotelGLPI/moreticket/blob/master/screenshots/miseenattente.PNG)
 
